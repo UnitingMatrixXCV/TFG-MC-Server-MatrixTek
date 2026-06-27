@@ -1,0 +1,13 @@
+name = "Gregtech Terminals"
+filename = "gregtechterminals-6.8.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "6eb74df5aaabe9553215b76b2f16daf465d8a7c8"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8275858
+project-id = 1423461

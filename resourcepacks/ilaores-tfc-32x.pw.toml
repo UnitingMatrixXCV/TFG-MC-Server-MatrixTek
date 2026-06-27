@@ -1,0 +1,13 @@
+name = "ILAORE's TFC 32x (terrafirmacraft, terra firma craft)"
+filename = "[1.20.1_ver_0.23]_ILAORE's_TFC_32x.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e1883e7e597b3e7c35c23c530811e4169e378ffb"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7951534
+project-id = 952112

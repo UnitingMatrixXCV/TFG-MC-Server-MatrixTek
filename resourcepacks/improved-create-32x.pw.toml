@@ -1,0 +1,13 @@
+name = "Improved Create 32x"
+filename = "[1.20.1_ver_0.06.1]_Improved_Create_32x.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "bbb13393f052cee815db4a9908e5d30696f604dc"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7383828
+project-id = 973588

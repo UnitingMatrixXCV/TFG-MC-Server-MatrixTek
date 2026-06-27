@@ -1,0 +1,7 @@
+**/.DS_Store
+.env
+.vscode
+copy.sh
+
+# Contains the Discord bot token on the live server; never commit it.
+config/Discord-Integration.toml

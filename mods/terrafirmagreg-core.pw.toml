@@ -1,0 +1,13 @@
+name = "TerraFirmaGreg-Core"
+filename = "TerraFirmaGreg-Core-Modern-0.9.14.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a627b12282202d3f03c799533456dcd095223088"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8307533
+project-id = 513402

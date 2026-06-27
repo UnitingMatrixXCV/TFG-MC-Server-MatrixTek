@@ -1,0 +1,7 @@
+.vscode
+copy.sh
+README.md
+
+# Server admin sets the Discord bot token directly on the server;
+# keep packwiz from distributing/overwriting it.
+config/Discord-Integration.toml

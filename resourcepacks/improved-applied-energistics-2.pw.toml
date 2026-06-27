@@ -1,0 +1,13 @@
+name = "Improved Applied Energistics 2 (ae2, ae 2)"
+filename = "[1.20.1_ver_0.05.1]_Improved_AE_2_32x.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a88aca7ec618bfb8ce4f2ab596c5c2c9c6e41193"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7590860
+project-id = 891816

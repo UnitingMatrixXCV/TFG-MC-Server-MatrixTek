@@ -1,0 +1,13 @@
+name = "GregTech Revival 32x"
+filename = "[ver_0.22]_GT_Revival 32x_1.19.2-1.20.1-1.21.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "56e46338a29a64c3218191e3418f21d731b5a17e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7397183
+project-id = 964322

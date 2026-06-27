@@ -1,0 +1,13 @@
+name = "Phoenix's Chromatic Codes"
+filename = "chromatic_codes-0.14.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "7bbfa839893842f407af58d811d9790413418477"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8286152
+project-id = 1483210

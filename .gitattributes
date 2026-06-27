@@ -1,0 +1,3 @@
+# packwiz hashes every file byte-for-byte, so git must store and check out
+# content verbatim — no line-ending normalization (it would desync the hashes).
+* -text

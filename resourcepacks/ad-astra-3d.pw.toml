@@ -1,0 +1,13 @@
+name = "Ad Astra 3D"
+filename = "Ad Astra 3D.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "5e64593611cea49516d32e4831f3ac946c095370"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 5604481
+project-id = 1056380

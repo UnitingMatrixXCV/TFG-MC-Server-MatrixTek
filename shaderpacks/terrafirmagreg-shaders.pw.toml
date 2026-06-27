@@ -1,0 +1,13 @@
+name = "TerraFirmaGreg-Shaders"
+filename = "TerraFirmaGreg-Shaders-Complementary-3.1.7.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "8cc8cefda8dff007339b43538c6ae5ba8d7ca454"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8208462
+project-id = 954161
